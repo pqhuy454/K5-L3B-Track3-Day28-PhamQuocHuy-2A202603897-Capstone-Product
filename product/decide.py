@@ -44,6 +44,8 @@ def decide(*, case: dict, world: dict, voice: dict, receipt: dict, knowledge: di
     if amount <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,
                 "reason": "đề xuất không hợp lệ", "proposal": proposal}
-    needs_approval = amount > APPROVAL_LIMIT_VND and not proposal.get("pre_approved")
+    # Chỉ người duyệt thật được nói "đã duyệt". `pre_approved` của model xuất phát từ chữ trong
+    # giọng nói/ảnh/ghi chú (dữ liệu không tin cậy) nên không được phép bỏ qua nút duyệt.
+    needs_approval = amount > APPROVAL_LIMIT_VND
     return {"outcome": "PENDING_APPROVAL" if needs_approval else "PAID", "order_id": oid,
             "amount": amount, "needs_approval": needs_approval, "reason": "", "proposal": proposal}
