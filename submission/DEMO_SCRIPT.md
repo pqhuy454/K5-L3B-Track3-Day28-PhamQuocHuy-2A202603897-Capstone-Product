@@ -33,4 +33,4 @@ Kết quả mong đợi: C-004 trước 2 phiếu, sau 1 phiếu. C-010 trước
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-_(điền)_
+Video quay màn hình nhịp 2 (C-004) và nhịp 3 (C-010), dài 1 phút 40 giây, không lời nói: https://drive.google.com/file/d/1zZh-k5uR6mjEvuQclRGxruejvcayGyNe/view?usp=sharing
